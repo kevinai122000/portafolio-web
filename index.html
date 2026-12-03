@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[TU NOMBRE] | Desarrollador Web</title>
+  <meta name="description" content="Desarrollador web freelance: landing pages, webs para negocios, tiendas online y rediseños.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo">&lt;<span>[TU NOMBRE]</span>/&gt;</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto" class="btn btn-sm">Contáctame</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="container hero-inner">
+      <div data-aos="fade-up">
+        <span class="status"><span class="dot"></span> Disponible para nuevos proyectos</span>
+        <h1>Hola, soy <span class="grad">[TU NOMBRE]</span><br>Desarrollador Web</h1>
+        <p class="lead">Creo sitios web modernos, rápidos y 100% adaptados a celular que ayudan a negocios a conseguir más clientes. Diseño atractivo, buen rendimiento y entrega puntual.</p>
+        <div class="hero-buttons">
+          <a href="#proyectos" class="btn">Ver mis proyectos</a>
+          <a href="#contacto" class="btn btn-outline">Hablemos</a>
+        </div>
+        <ul class="stack">
+          <li><i class="fa-brands fa-html5"></i> HTML</li>
+          <li><i class="fa-brands fa-css3-alt"></i> CSS</li>
+          <li><i class="fa-brands fa-js"></i> JavaScript</li>
+          <li><i class="fa-solid fa-mobile-screen"></i> Responsive</li>
+          <li><i class="fa-brands fa-github"></i> Git</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section" id="proyectos">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <span class="kicker">Portafolio</span>
+        <h2>Proyectos de muestra</h2>
+        <p class="sub">Webs completas para negocios ficticios, listas para adaptar a tu marca.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project" data-aos="fade-up">
+          <a href="restaurante/" class="project-preview preview-rest">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=65" alt="Vista previa web restaurante Sabor Andino" onerror="this.style.display='none'">
+            <span class="preview-label"><i class="fa-solid fa-utensils"></i> Sabor Andino</span>
+          </a>
+          <div class="project-body">
+            <h3>Restaurante "Sabor Andino"</h3>
+            <p>Menú por categorías, galería, testimonios, mapa, horario y reservas por WhatsApp.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>AOS</span></div>
+            <a href="restaurante/" class="project-link">Ver demo <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="project" data-aos="fade-up" data-aos-delay="100">
+          <a href="clinica/" class="project-preview preview-clin">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=900&q=65" alt="Vista previa web clínica dental Sonrisa Plena" onerror="this.style.display='none'">
+            <span class="preview-label"><i class="fa-solid fa-tooth"></i> Sonrisa Plena</span>
+          </a>
+          <div class="project-body">
+            <h3>Clínica dental "Sonrisa Plena"</h3>
+            <p>Servicios, equipo médico, formulario de citas con validación y preguntas frecuentes.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>Formularios</span></div>
+            <a href="clinica/" class="project-link">Ver demo <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="project" data-aos="fade-up" data-aos-delay="200">
+          <a href="tienda/" class="project-preview preview-shop">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=900&q=65" alt="Vista previa tienda online Urban Style" onerror="this.style.display='none'">
+            <span class="preview-label"><i class="fa-solid fa-bag-shopping"></i> Urban Style</span>
+          </a>
+          <div class="project-body">
+            <h3>Tienda online "Urban Style"</h3>
+            <p>Catálogo con filtros, carrito de compras funcional, ofertas con cuenta regresiva y newsletter.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>E-commerce</span></div>
+            <a href="tienda/" class="project-link">Ver demo <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section section-alt" id="servicios">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <span class="kicker">Servicios</span>
+        <h2>¿En qué te puedo ayudar?</h2>
+      </div>
+      <div class="services">
+        <div class="service" data-aos="fade-up"><i class="fa-solid fa-rocket"></i><h3>Landing pages</h3><p>Páginas de una sola sección enfocadas en vender un producto o captar clientes.</p></div>
+        <div class="service" data-aos="fade-up" data-aos-delay="100"><i class="fa-solid fa-store"></i><h3>Webs para negocios</h3><p>Sitios completos para restaurantes, clínicas, consultorios, estudios y más.</p></div>
+        <div class="service" data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-cart-shopping"></i><h3>Tiendas online</h3><p>Catálogos con carrito de compras y pedidos por WhatsApp o pasarela de pago.</p></div>
+        <div class="service" data-aos="fade-up" data-aos-delay="300"><i class="fa-solid fa-wand-magic-sparkles"></i><h3>Rediseños</h3><p>Moderniza tu web actual: más rápida, más bonita y adaptada a celular.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="section" id="proceso">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <span class="kicker">Cómo trabajo</span>
+        <h2>Un proceso simple y claro</h2>
+      </div>
+      <ol class="steps">
+        <li data-aos="fade-up"><span>01</span><h3>Conversamos</h3><p>Entiendo tu negocio, tus objetivos y lo que necesitas.</p></li>
+        <li data-aos="fade-up" data-aos-delay="100"><span>02</span><h3>Diseño</h3><p>Te muestro una propuesta visual antes de programar.</p></li>
+        <li data-aos="fade-up" data-aos-delay="200"><span>03</span><h3>Desarrollo</h3><p>Construyo tu web rápida, segura y responsive.</p></li>
+        <li data-aos="fade-up" data-aos-delay="300"><span>04</span><h3>Entrega</h3><p>Publico tu web y te enseño a usarla. Soporte incluido.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contact" id="contacto">
+    <div class="container contact-inner" data-aos="zoom-in">
+      <h2>¿Tienes un proyecto en mente?</h2>
+      <p>Escríbeme y te respondo en menos de 24 horas con una propuesta.</p>
+      <div class="contact-buttons">
+        <a href="https://wa.me/51900000000?text=Hola%2C%20vi%20tu%20portafolio%20y%20quiero%20una%20web" target="_blank" rel="noopener" class="cbtn wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="mailto:tucorreo@ejemplo.com?subject=Quiero%20una%20web" class="cbtn mail"><i class="fa-solid fa-envelope"></i> Correo</a>
+        <a href="https://www.fiverr.com/tu-usuario" target="_blank" rel="noopener" class="cbtn fiverr"><i class="fa-solid fa-f"></i> Fiverr</a>
+        <a href="https://www.workana.com/freelancer/tu-usuario" target="_blank" rel="noopener" class="cbtn workana"><i class="fa-solid fa-briefcase"></i> Workana</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> [TU NOMBRE] · Desarrollador Web</p>
+      <a href="https://github.com/tu-usuario" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

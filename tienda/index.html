@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Style | Ropa urbana</title>
+  <meta name="description" content="Urban Style – Tienda online de ropa urbana. Web de demostración.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="promo-strip">🔥 Envío gratis en compras mayores a S/ 199 · Código <strong>URBAN10</strong> = 10% OFF (demo)</div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">URBAN<span>STYLE</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#nosotros">Por qué nosotros</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Abrir carrito"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></button>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO / BANNER -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text" data-aos="fade-up">
+        <span class="tag">Nueva colección 2026</span>
+        <h1>Viste tu<br><span>actitud.</span></h1>
+        <p>Streetwear cómodo, moderno y con estilo propio. Diseñado para la ciudad.</p>
+        <a href="#catalogo" class="btn">Comprar ahora <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="hero-img" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=900&q=70" alt="Modelo con ropa urbana" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="section" id="catalogo">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <h2>Catálogo</h2>
+        <div class="filters" id="filters">
+          <button class="filter active" data-cat="todos">Todos</button>
+          <button class="filter" data-cat="polos">Polos</button>
+          <button class="filter" data-cat="poleras">Poleras</button>
+          <button class="filter" data-cat="pantalones">Pantalones</button>
+          <button class="filter" data-cat="accesorios">Accesorios</button>
+        </div>
+      </div>
+      <div class="products" id="products"></div>
+    </div>
+  </section>
+
+  <!-- OFERTAS -->
+  <section class="offer" id="ofertas">
+    <div class="container offer-inner" data-aos="fade-up">
+      <div>
+        <span class="tag tag-light">Solo esta semana</span>
+        <h2>Hasta <strong>40% OFF</strong> en poleras</h2>
+        <p>Aprovecha la temporada con descuentos en nuestras prendas más vendidas.</p>
+      </div>
+      <div class="countdown" id="countdown">
+        <div><span id="cdD">00</span><small>Días</small></div>
+        <div><span id="cdH">00</span><small>Horas</small></div>
+        <div><span id="cdM">00</span><small>Min</small></div>
+        <div><span id="cdS">00</span><small>Seg</small></div>
+      </div>
+      <a href="#catalogo" class="btn btn-light" data-goto="poleras">Ver ofertas</a>
+    </div>
+  </section>
+
+  <!-- POR QUÉ COMPRARNOS -->
+  <section class="section" id="nosotros">
+    <div class="container">
+      <div class="section-head center" data-aos="fade-up"><h2>¿Por qué comprarnos?</h2></div>
+      <div class="features">
+        <div class="feature" data-aos="fade-up"><i class="fa-solid fa-truck-fast"></i><h3>Envío rápido</h3><p>Recibe tu pedido en 24–72 h en todo el país.</p></div>
+        <div class="feature" data-aos="fade-up" data-aos-delay="100"><i class="fa-solid fa-rotate-left"></i><h3>Cambios fáciles</h3><p>30 días para cambios sin complicaciones.</p></div>
+        <div class="feature" data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-lock"></i><h3>Pago seguro</h3><p>Tarjetas, billeteras digitales y contraentrega.</p></div>
+        <div class="feature" data-aos="fade-up" data-aos-delay="300"><i class="fa-solid fa-leaf"></i><h3>Algodón premium</h3><p>Materiales de calidad que duran más.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" id="newsletter">
+    <div class="container news-inner" data-aos="fade-up">
+      <h2>Únete al club Urban</h2>
+      <p>Recibe lanzamientos y descuentos exclusivos antes que nadie.</p>
+      <form id="newsForm" class="news-form" novalidate>
+        <input type="email" id="newsEmail" placeholder="tu@correo.com" aria-label="Correo electrónico">
+        <button type="submit" class="btn">Suscribirme</button>
+      </form>
+      <p class="news-msg" id="newsMsg"></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo">URBAN<span>STYLE</span></a>
+      <p>© <span id="year"></span> Urban Style · Tienda ficticia – web de demostración.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CARRITO -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart" id="cart" aria-label="Carrito de compras">
+    <div class="cart-head">
+      <h3>Tu carrito</h3>
+      <button class="close" id="cartClose" aria-label="Cerrar carrito"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">S/ 0.00</strong></div>
+      <button class="btn btn-block" id="checkout">Finalizar compra</button>
+      <button class="link-btn" id="clearCart">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
