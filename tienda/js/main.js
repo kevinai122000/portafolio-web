@@ -2,22 +2,22 @@
 const IMG = (id) => `https://images.unsplash.com/${id}?w=500&q=65`;
 
 const productos = [
-  { id: 1, nombre: 'Polo Oversize Negro', cat: 'polos', precio: 59, img: IMG('photo-1521572163474-6864f9cf17ab') },
-  { id: 2, nombre: 'Polo Básico Blanco', cat: 'polos', precio: 45, img: IMG('photo-1622445275463-afa2ab738c34') },
-  { id: 3, nombre: 'Polo Estampado Street', cat: 'polos', precio: 65, img: IMG('photo-1583743814966-8936f5b7be1a') },
-  { id: 4, nombre: 'Polera Hoodie Gris', cat: 'poleras', precio: 89, antes: 139, img: IMG('photo-1556821840-3a63f95609a7') },
-  { id: 5, nombre: 'Polera Cropped Beige', cat: 'poleras', precio: 79, antes: 119, img: IMG('photo-1578587018452-892bacefd3f2') },
-  { id: 6, nombre: 'Polera Zip Negra', cat: 'poleras', precio: 99, antes: 149, img: IMG('photo-1620799140408-edc6dcb6d633') },
-  { id: 7, nombre: 'Jogger Cargo Verde', cat: 'pantalones', precio: 109, img: IMG('photo-1624378439575-d8705ad7ae80') },
-  { id: 8, nombre: 'Jean Baggy Azul', cat: 'pantalones', precio: 129, img: IMG('photo-1542272604-787c3835535d') },
-  { id: 9, nombre: 'Gorra Urban Logo', cat: 'accesorios', precio: 39, img: IMG('photo-1588850561407-ed78c282e89b') },
-  { id: 10, nombre: 'Mochila Street', cat: 'accesorios', precio: 119, img: IMG('photo-1553062407-98eeb64c6a62') },
-  { id: 11, nombre: 'Medias Pack x3', cat: 'accesorios', precio: 29, img: IMG('photo-1586350977771-b3b0abd50c82') },
-  { id: 12, nombre: 'Polo Manga Larga', cat: 'polos', precio: 69, img: IMG('photo-1618354691373-d851c5c3a990') }
+  { id: 1, nombre: 'Polo Oversize Negro', cat: 'polos', precio: 19, img: IMG('photo-1521572163474-6864f9cf17ab') },
+  { id: 2, nombre: 'Polo Básico Blanco', cat: 'polos', precio: 15, img: IMG('photo-1622445275463-afa2ab738c34') },
+  { id: 3, nombre: 'Polo Estampado Street', cat: 'polos', precio: 22, img: IMG('photo-1583743814966-8936f5b7be1a') },
+  { id: 4, nombre: 'Polera Hoodie Gris', cat: 'poleras', precio: 29, antes: 45, img: IMG('photo-1556821840-3a63f95609a7') },
+  { id: 5, nombre: 'Polera Cropped Beige', cat: 'poleras', precio: 25, antes: 39, img: IMG('photo-1578587018452-892bacefd3f2') },
+  { id: 6, nombre: 'Polera Zip Negra', cat: 'poleras', precio: 32, antes: 49, img: IMG('photo-1620799140408-edc6dcb6d633') },
+  { id: 7, nombre: 'Jogger Cargo Verde', cat: 'pantalones', precio: 35, img: IMG('photo-1624378439575-d8705ad7ae80') },
+  { id: 8, nombre: 'Jean Baggy Azul', cat: 'pantalones', precio: 42, img: IMG('photo-1542272604-787c3835535d') },
+  { id: 9, nombre: 'Gorra Urban Logo', cat: 'accesorios', precio: 12, img: IMG('photo-1588850561407-ed78c282e89b') },
+  { id: 10, nombre: 'Mochila Street', cat: 'accesorios', precio: 38, img: IMG('photo-1553062407-98eeb64c6a62') },
+  { id: 11, nombre: 'Medias Pack x3', cat: 'accesorios', precio: 9, img: IMG('photo-1586350977771-b3b0abd50c82') },
+  { id: 12, nombre: 'Polo Manga Larga', cat: 'polos', precio: 22, img: IMG('photo-1618354691373-d851c5c3a990') }
 ];
 
 const $ = (s) => document.querySelector(s);
-const money = (n) => `S/ ${n.toFixed(2)}`;
+const money = (n) => `$${n.toFixed(2)}`;
 const productsEl = $('#products');
 
 // ===== Render catálogo con filtro =====
